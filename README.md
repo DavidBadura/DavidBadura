@@ -18,11 +18,11 @@ My name is David Badura, I'm a freelance software engineer from germany.
 
 #### 🔭 Latest releases I've contributed to
 
-- [patchlevel/hydrator](https://github.com/patchlevel/hydrator) ([2.1.1](https://github.com/patchlevel/hydrator/releases/tag/2.1.1), 1 month ago) - This library enables seamless hydration of objects to arrays and back again. It’s optimized for both developer experience (DX) and performance.
+- [patchlevel/hydrator](https://github.com/patchlevel/hydrator) ([2.2.0](https://github.com/patchlevel/hydrator/releases/tag/2.2.0), today) - This library enables seamless hydration of objects to arrays and back again. It’s optimized for both developer experience (DX) and performance.
+- [patchlevel/rango](https://github.com/patchlevel/rango) ([1.2.0](https://github.com/patchlevel/rango/releases/tag/1.2.0), today) - Rango is a high-performance PHP library that reimplements the MongoDB PHP API on top of PostgreSQL using the power of JSONB
+- [patchlevel/worker](https://github.com/patchlevel/worker) ([1.8.0](https://github.com/patchlevel/worker/releases/tag/1.8.0), today) - Gives the opportunity to build a stable worker that terminates properly when limits are exceeded.
 - [patchlevel/event-sourcing-bundle](https://github.com/patchlevel/event-sourcing-bundle) ([3.18.0](https://github.com/patchlevel/event-sourcing-bundle/releases/tag/3.18.0), 2 months ago) - An event sourcing bundle, complete with all the essential features, powered by the reliable Doctrine ecosystem and focused on developer experience.
 - [patchlevel/laravel-event-sourcing](https://github.com/patchlevel/laravel-event-sourcing) ([1.5.0](https://github.com/patchlevel/laravel-event-sourcing/releases/tag/1.5.0), 2 months ago) - An event sourcing laravel package, complete with all the essential features, powered by the reliable Doctrine ecosystem and focused on developer experience.
-- [patchlevel/event-sourcing](https://github.com/patchlevel/event-sourcing) ([3.22.1](https://github.com/patchlevel/event-sourcing/releases/tag/3.22.1), 2 months ago) - An event sourcing library, complete with all the essential features,  powered by the reliable Doctrine ecosystem and focused on developer experience.
-- [patchlevel/worker](https://github.com/patchlevel/worker) ([1.7.0](https://github.com/patchlevel/worker/releases/tag/1.7.0), 2 months ago) - Gives the opportunity to build a stable worker that terminates properly when limits are exceeded.
 
 #### 📫 How to reach me
 
