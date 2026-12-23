@@ -18,7 +18,7 @@ My name is David Badura, I'm a freelance software engineer from germany.
 
 #### 🔭 Latest releases I've contributed to
 
-- [patchlevel/event-sourcing-psalm-plugin](https://github.com/patchlevel/event-sourcing-psalm-plugin) ([3.3.0](https://github.com/patchlevel/event-sourcing-psalm-plugin/releases/tag/3.3.0), 6 days ago) - psalm plugin for patchlevel/event-sourcing
+- [patchlevel/event-sourcing-psalm-plugin](https://github.com/patchlevel/event-sourcing-psalm-plugin) ([3.3.0](https://github.com/patchlevel/event-sourcing-psalm-plugin/releases/tag/3.3.0), 1 week ago) - psalm plugin for patchlevel/event-sourcing
 - [patchlevel/event-sourcing](https://github.com/patchlevel/event-sourcing) ([3.23.3](https://github.com/patchlevel/event-sourcing/releases/tag/3.23.3), 1 week ago) - An event sourcing library, complete with all the essential features,  powered by the reliable Doctrine ecosystem and focused on developer experience.
 - [patchlevel/event-sourcing-phpstan-extension](https://github.com/patchlevel/event-sourcing-phpstan-extension) ([1.4.1](https://github.com/patchlevel/event-sourcing-phpstan-extension/releases/tag/1.4.1), 1 week ago) - phpstan extension for event-sourcing library.
 - [patchlevel/event-sourcing-dashboard-bundle](https://github.com/patchlevel/event-sourcing-dashboard-bundle) ([1.1.0](https://github.com/patchlevel/event-sourcing-dashboard-bundle/releases/tag/1.1.0), 1 week ago) - This bundle provides web ui interfaces for the patchlevel/event-sourcing. 
