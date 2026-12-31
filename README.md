@@ -18,11 +18,11 @@ My name is David Badura, I'm a freelance software engineer from germany.
 
 #### 🔭 Latest releases I've contributed to
 
-- [patchlevel/laravel-event-sourcing](https://github.com/patchlevel/laravel-event-sourcing) ([1.6.1](https://github.com/patchlevel/laravel-event-sourcing/releases/tag/1.6.1), 1 day ago) - An event sourcing laravel package, complete with all the essential features, powered by the reliable Doctrine ecosystem and focused on developer experience.
+- [patchlevel/laravel-event-sourcing](https://github.com/patchlevel/laravel-event-sourcing) ([1.6.1](https://github.com/patchlevel/laravel-event-sourcing/releases/tag/1.6.1), 2 days ago) - An event sourcing laravel package, complete with all the essential features, powered by the reliable Doctrine ecosystem and focused on developer experience.
 - [patchlevel/event-sourcing-psalm-plugin](https://github.com/patchlevel/event-sourcing-psalm-plugin) ([3.3.0](https://github.com/patchlevel/event-sourcing-psalm-plugin/releases/tag/3.3.0), 2 weeks ago) - psalm plugin for patchlevel/event-sourcing
 - [patchlevel/event-sourcing](https://github.com/patchlevel/event-sourcing) ([3.23.3](https://github.com/patchlevel/event-sourcing/releases/tag/3.23.3), 2 weeks ago) - An event sourcing library, complete with all the essential features,  powered by the reliable Doctrine ecosystem and focused on developer experience.
 - [patchlevel/event-sourcing-phpstan-extension](https://github.com/patchlevel/event-sourcing-phpstan-extension) ([1.4.1](https://github.com/patchlevel/event-sourcing-phpstan-extension/releases/tag/1.4.1), 2 weeks ago) - phpstan extension for event-sourcing library.
-- [patchlevel/event-sourcing-dashboard-bundle](https://github.com/patchlevel/event-sourcing-dashboard-bundle) ([1.1.0](https://github.com/patchlevel/event-sourcing-dashboard-bundle/releases/tag/1.1.0), 2 weeks ago) - This bundle provides web ui interfaces for the patchlevel/event-sourcing. 
+- [patchlevel/event-sourcing-dashboard-bundle](https://github.com/patchlevel/event-sourcing-dashboard-bundle) ([1.1.0](https://github.com/patchlevel/event-sourcing-dashboard-bundle/releases/tag/1.1.0), 3 weeks ago) - This bundle provides web ui interfaces for the patchlevel/event-sourcing. 
 
 #### 📫 How to reach me
 
